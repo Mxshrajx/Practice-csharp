@@ -1,0 +1,14 @@
+G:\Revature\practice\bin\Debug\net10.0\practice.exe
+G:\Revature\practice\bin\Debug\net10.0\practice.deps.json
+G:\Revature\practice\bin\Debug\net10.0\practice.runtimeconfig.json
+G:\Revature\practice\bin\Debug\net10.0\practice.dll
+G:\Revature\practice\bin\Debug\net10.0\practice.pdb
+G:\Revature\practice\obj\Debug\net10.0\practice.GeneratedMSBuildEditorConfig.editorconfig
+G:\Revature\practice\obj\Debug\net10.0\practice.AssemblyInfoInputs.cache
+G:\Revature\practice\obj\Debug\net10.0\practice.AssemblyInfo.cs
+G:\Revature\practice\obj\Debug\net10.0\practice.csproj.CoreCompileInputs.cache
+G:\Revature\practice\obj\Debug\net10.0\practice.dll
+G:\Revature\practice\obj\Debug\net10.0\refint\practice.dll
+G:\Revature\practice\obj\Debug\net10.0\practice.pdb
+G:\Revature\practice\obj\Debug\net10.0\practice.genruntimeconfig.cache
+G:\Revature\practice\obj\Debug\net10.0\ref\practice.dll
